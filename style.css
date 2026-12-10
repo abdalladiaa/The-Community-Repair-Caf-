@@ -180,6 +180,123 @@ section {
   object-fit: cover;
 }
 
+.repair-stories {
+  min-height: auto;
+  padding: 72px 0 80px;
+  background: #f8f7f2;
+}
+
+.stories-container {
+  width: min(86%, 1120px);
+  margin: 0 auto;
+}
+
+.stories-heading {
+  margin-bottom: 28px;
+}
+
+.section-eyebrow {
+  display: block;
+  margin-bottom: 9px;
+  color: #24634e;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.stories-heading h2 {
+  margin-bottom: 8px;
+  color: #27342e;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.2;
+}
+
+.stories-heading p {
+  color: #737b75;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.story-card {
+  overflow: hidden;
+  border: 1px solid #dfe4de;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgb(38 54 44 / 5%);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.story-card:hover {
+  transform: translateY(-6px);
+  border-color: #bfd3c5;
+  box-shadow: 0 12px 24px rgb(38 54 44 / 13%);
+}
+
+.story-card > img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+
+.story-card:hover > img {
+  transform: scale(1.04);
+}
+
+.story-content {
+  padding: 14px 16px 13px;
+}
+
+.story-category {
+  display: inline-block;
+  margin-bottom: 7px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #e4f1e9;
+  color: #24634e;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.story-content h3 {
+  margin-bottom: 7px;
+  color: #29362f;
+  font-size: 20px;
+}
+
+.story-content p {
+  min-height: 57px;
+  color: #68736d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.story-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e9e5;
+  color: #648174;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+}
+
 /* ===== Workshops section ===== */
 .workshops-section {
   min-height: auto;
